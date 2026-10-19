@@ -62,7 +62,7 @@ export default function Breadcrumbs({
       </ol>
 
       {/* IP */}
-      <div className="bg-emerald-400 text-black text-sm font-medium px-4 py-2 rounded-2xl">
+      <div className="hidden lg:block bg-emerald-400 text-black text-sm font-medium px-4 py-2 rounded-2xl">
         <span>play.carbonnetwork.net</span>
       </div>
     </nav>

@@ -7,6 +7,7 @@ import "@flaticon/flaticon-uicons/css/all/all.css";
 
 import Sidebar from "./src/components/Navigation/Sidebar";
 import Footer from "./src/components/Navigation/Footer";
+import MobileNav from "./src/components/Navigation/MobileNav";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -30,8 +31,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`h-full antialiased`}
     >
       <body className="min-h-full bg-gray-100 gradient-background">
-        <div className="mx-auto flex gap-4 min-h-screen max-w-9xl my-8 px-6">
+        <div className="lg:mx-auto lg:flex gap-4 min-h-screen lg:max-w-9xl my-8 px-6">
           <Sidebar />
+          <MobileNav />
 
           <main className="flex-1">
             {children}

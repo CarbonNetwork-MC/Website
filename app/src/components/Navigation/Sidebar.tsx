@@ -14,7 +14,7 @@ export default function Sidebar() {
   const pathname = usePathname();
 
   return (
-    <nav className="flex flex-col gap-2 bg-white rounded-md shadow-md p-4 w-48">
+    <nav className="hidden lg:flex lg:flex-col lg:gap-2 bg-white rounded-md shadow-md p-4 w-48">
       {/* Icon */}
       <div className="flex items-center justify-center mb-8">
         <Image
