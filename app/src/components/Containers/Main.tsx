@@ -11,7 +11,7 @@ export default function MainContainer({
 }: MainContainerProps) {
   return (
     <div
-      className={`bg-white dark:bg-gray-800 rounded-lg shadow-md mb-4 p-4 ${className}`}
+      className={`bg-white rounded-lg shadow-md mb-4 p-4 ${className}`}
     >
       {children}
     </div>
