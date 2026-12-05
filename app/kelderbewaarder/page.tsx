@@ -3,7 +3,7 @@ import Image from "next/image";
 import Breadcrumbs from "@/app/src/components/Navigation/Breadcrumbs";
 import MainContainer from "@/app/src/components/Containers/Main";
 
-export default function Librarian() {
+export default function Kelderbewaarder() {
   return (
     <>
     <Breadcrumbs
@@ -15,7 +15,7 @@ export default function Librarian() {
         },
         {
           url: "/boeken",
-          label: "Librarian (hidden)",
+          label: "Kelderbewaarder (hidden)",
         },
       ]}
     />
